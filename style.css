@@ -1872,3 +1872,81 @@ body {
 
 }
 
+/* =================================
+   CONSISTENT EDITORIAL PAGE HEADERS
+================================= */
+
+/* Dusty blue label */
+
+.editorial-label {
+  display: inline-block;
+  background: #c8dce0;
+  color: #405b5c;
+  padding: 0.6rem 1.5rem;
+  font-family: Georgia, serif;
+  font-size: 0.72rem;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+/* Terracotta subtitle */
+
+.editorial-subtitle {
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  letter-spacing: 1.5px;
+  line-height: 1.7;
+  font-weight: bold;
+  color: #9b766b;
+  margin-top: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Papers page */
+
+.papers-header .editorial-label,
+.experience-heading .editorial-label {
+  margin-bottom: 2rem;
+}
+
+.papers-header .editorial-subtitle {
+  margin-bottom: 1.5rem;
+}
+
+.papers-header .papers-intro {
+  max-width: 800px;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--text-main);
+}
+
+/* Experience page */
+
+.experience-heading .editorial-subtitle {
+  margin-bottom: 1rem;
+}
+
+.experience-heading .experience-summary {
+  max-width: 750px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #62766c;
+  margin-top: 0.5rem;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .editorial-label {
+    font-size: 0.65rem;
+    padding: 0.55rem 1.1rem;
+  }
+
+  .editorial-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+  }
+
+}
