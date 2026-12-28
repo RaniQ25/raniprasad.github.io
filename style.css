@@ -1473,3 +1473,32 @@ body {
   }
 
 }
+
+/* ===== Experience Photo Collage ===== */
+
+.aside-collage {
+  margin-top: 2rem;
+  padding: 0.6rem;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(100, 130, 112, 0.25);
+  border-radius: 6px;
+}
+
+.aside-collage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+.aside-collage > span {
+  display: block;
+  margin-top: 0.8rem;
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  color: #64796c;
+}
