@@ -1502,3 +1502,373 @@ body {
   line-height: 1.6;
   color: #64796c;
 }
+
+
+/* ==========================================
+   ABOUT PAGE - EDITORIAL MAGAZINE DESIGN
+========================================== */
+
+.about-editorial {
+  max-width: 1220px;
+  width: calc(100% - 3rem);
+  margin: 2rem auto;
+  padding: 5rem 4rem;
+  box-sizing: border-box;
+  background: #f7f4eb;
+  color: #26382f;
+  border-radius: 5px;
+}
+
+/* Opening section */
+
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.75fr);
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.about-intro {
+  min-width: 0;
+}
+
+.about-label {
+  display: inline-block;
+  background: #c8dce0;
+  color: #405b5c;
+  padding: 0.6rem 1.5rem;
+  font-size: 0.72rem;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.about-intro > h1 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  color: #263d32;
+  margin: 0 0 1rem;
+}
+
+.about-intro > h1 em {
+  font-weight: normal;
+}
+
+.about-deck {
+  font-size: 0.9rem;
+  letter-spacing: 1.5px;
+  color: #9b766b;
+  margin-bottom: 3rem;
+}
+
+/* Some Context */
+
+.about-context {
+  margin-top: 2.5rem;
+}
+
+.about-context h2 {
+  font-size: 2rem;
+  color: #263d32;
+  margin-bottom: 1.3rem;
+}
+
+.about-context p {
+  font-size: 1.04rem;
+  line-height: 1.95;
+  color: #34443b;
+  margin: 0;
+}
+
+/* Academic information panel */
+
+.about-information {
+  background: #cddfe1;
+  padding: 1.8rem;
+  color: #344e50;
+  margin-top: 2.5rem;
+}
+
+.information-heading {
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #597273;
+}
+
+.information-item {
+  display: grid;
+  grid-template-columns: 35px 1fr;
+  gap: 0.8rem;
+  align-items: start;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid rgba(64, 91, 92, 0.2);
+}
+
+.information-number {
+  font-size: 0.8rem;
+  color: #9b766b;
+  padding-top: 0.2rem;
+}
+
+.information-item h3 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  margin: 0 0 0.3rem;
+  color: #344e50;
+}
+
+.information-item p {
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #607777;
+  margin: 0;
+}
+
+.information-bottom {
+  font-size: 0.62rem;
+  letter-spacing: 1.1px;
+  line-height: 1.7;
+  color: #607777;
+  margin-top: 1.5rem;
+}
+
+/* Main editorial content */
+
+.about-story {
+  display: grid;
+  grid-template-columns: 0.7fr 1.5fr;
+  gap: 4rem;
+  margin-top: 5rem;
+  padding-top: 3rem;
+  border-top: 1px solid #c7d4c6;
+}
+
+.story-heading {
+  position: relative;
+}
+
+.story-number {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 1.8px;
+  font-weight: bold;
+  color: #78917c;
+  margin-bottom: 1.5rem;
+}
+
+.decorative-word {
+  font-size: 5.5rem;
+  line-height: 1;
+  font-style: italic;
+  color: #b47e70;
+  margin: 1rem 0 0.5rem;
+}
+
+.story-heading h2 {
+  font-size: 1.8rem;
+  line-height: 1.25;
+  color: #263d32;
+  margin: 0;
+}
+
+.story-content {
+  min-width: 0;
+}
+
+.story-content > p {
+  font-size: 1.02rem;
+  line-height: 1.95;
+  color: #34443b;
+  margin: 0 0 1.8rem;
+}
+
+/* Highlighted section */
+
+.about-highlight {
+  margin: 2.5rem 0;
+  padding: 1.8rem 2rem;
+  background: #e4e9d9;
+  border-left: 4px solid #a6b99d;
+}
+
+.about-highlight > span {
+  font-size: 0.68rem;
+  letter-spacing: 1.5px;
+  color: #708470;
+  font-weight: bold;
+}
+
+.about-highlight h3 {
+  font-size: 1.9rem;
+  font-style: italic;
+  font-weight: normal;
+  color: #394b3e;
+  margin: 0.8rem 0 0;
+}
+
+/* Learning Together */
+
+.learning-together {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3rem;
+  margin-top: 5rem;
+  padding: 3rem;
+  background: #e7d8cf;
+  color: #624a42;
+}
+
+.learning-heading h2 {
+  font-size: 2.8rem;
+  line-height: 1.1;
+  margin: 0 0 1rem;
+  color: #67483f;
+}
+
+.learning-heading h2 em {
+  font-weight: normal;
+}
+
+.learning-heading > p {
+  font-size: 0.98rem;
+  line-height: 1.8;
+  color: #72584d;
+}
+
+.collaboration-content {
+  padding: 0.5rem 0;
+}
+
+.collaboration-label {
+  font-size: 0.7rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #966d60;
+  margin-bottom: 1.2rem;
+}
+
+.collaboration-content > p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #624a42;
+}
+
+.collaboration-footer {
+  padding-top: 1.2rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid rgba(103, 72, 63, 0.25);
+  font-size: 0.94rem;
+  line-height: 1.8;
+  color: #72584d;
+}
+
+.collaboration-footer a {
+  color: #67483f;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 1px solid #b47e70;
+}
+
+.collaboration-footer a:hover {
+  color: #344e50;
+}
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+
+  .about-editorial {
+    padding: 4rem 2.5rem;
+  }
+
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-information {
+    margin-top: 1rem;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .story-heading {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .story-number {
+    grid-column: 1 / -1;
+  }
+
+  .decorative-word {
+    font-size: 4rem;
+    margin: 0;
+  }
+
+  .learning-together {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .about-editorial {
+    width: calc(100% - 1.5rem);
+    margin: 0.75rem auto;
+    padding: 4rem 1.3rem 3rem;
+  }
+
+  .about-intro > h1 {
+    font-size: 3rem;
+  }
+
+  .about-context h2 {
+    font-size: 1.7rem;
+  }
+
+  .about-context p,
+  .story-content > p {
+    font-size: 0.97rem;
+    line-height: 1.85;
+  }
+
+  .about-information {
+    padding: 1.3rem;
+  }
+
+  .story-heading h2 {
+    font-size: 1.5rem;
+  }
+
+  .decorative-word {
+    font-size: 3.7rem;
+  }
+
+  .about-highlight {
+    padding: 1.4rem;
+  }
+
+  .about-highlight h3 {
+    font-size: 1.55rem;
+  }
+
+  .learning-together {
+    padding: 1.6rem;
+  }
+
+  .learning-heading h2 {
+    font-size: 2.3rem;
+  }
+
+}
+
