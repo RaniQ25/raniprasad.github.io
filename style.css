@@ -2320,3 +2320,8 @@ body {
   letter-spacing: normal;
   opacity: 1;
 }
+/* Darken the Experience page introductory text */
+
+.experience-summary {
+  color: var(--text-main);
+}
