@@ -290,3 +290,110 @@ body {
   transform: scale(1.1);
   transition: transform 0.2s ease;
 }
+
+
+/* =================================
+   EXPERIENCE PAGE
+================================= */
+
+.experience-page {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 6rem 3rem 5rem;
+}
+
+.experience-page > h1 {
+  margin-bottom: 0.7rem;
+}
+
+.page-intro {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin-bottom: 3.5rem;
+  color: var(--text-main);
+}
+
+/* Main Sections */
+
+.experience-section {
+  margin-bottom: 3.5rem;
+}
+
+.experience-section > h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 2px solid var(--accent-soft);
+}
+
+/* Individual Experience Entries */
+
+.experience-item {
+  margin-bottom: 2.5rem;
+  padding: 1.8rem 2rem;
+  background: rgba(255, 255, 255, 0.42);
+  border-left: 4px solid var(--accent-soft);
+  border-radius: 10px;
+  transition: background 0.25s ease;
+}
+
+.experience-item:hover {
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.experience-item h3 {
+  font-size: 1.4rem;
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  color: var(--accent-dark);
+}
+
+.experience-place {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+}
+
+.experience-date {
+  font-size: 0.98rem;
+  font-style: italic;
+  color: #62766c;
+  margin-top: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.experience-item ul {
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+.experience-item li {
+  line-height: 1.8;
+  margin-bottom: 0.5rem;
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 768px) {
+
+  .experience-page {
+    padding: 5rem 1.5rem 3rem;
+  }
+
+  .experience-section > h2 {
+    font-size: 1.65rem;
+  }
+
+  .experience-item {
+    padding: 1.3rem 1.2rem;
+  }
+
+  .experience-item h3 {
+    font-size: 1.2rem;
+  }
+
+  .experience-item li {
+    line-height: 1.7;
+  }
+
+}
