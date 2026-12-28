@@ -1101,3 +1101,375 @@ body {
     max-height: 350px;
   }
 }
+
+/* ==========================================
+   EXPERIENCE PAGE - EDITORIAL PORTFOLIO
+========================================== */
+
+.portfolio-experience {
+  max-width: 1250px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  padding: 6rem 2rem 5rem;
+  box-sizing: border-box;
+  color: var(--text-main);
+}
+
+/* Page heading */
+
+.experience-heading {
+  max-width: 750px;
+  margin-bottom: 4rem;
+}
+
+.experience-heading .eyebrow,
+.experience-aside .eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+  color: #718879;
+  margin-bottom: 1rem;
+}
+
+.experience-heading h1 {
+  font-size: clamp(3rem, 6vw, 5.2rem);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: var(--accent-dark);
+  margin: 0 0 1.5rem;
+}
+
+.experience-heading h1 em {
+  font-weight: normal;
+}
+
+.experience-heading > p {
+  max-width: 570px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #62766c;
+}
+
+/* Main two-column layout */
+
+.experience-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(230px, 0.75fr);
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.experience-main {
+  min-width: 0;
+}
+
+/* Experience sections */
+
+.portfolio-section {
+  margin-bottom: 4rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1.8rem;
+  border-bottom: 1px solid #a8cbbb;
+}
+
+.section-heading > span {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: #789b88;
+}
+
+.section-heading h2 {
+  font-size: 1.75rem;
+  color: var(--accent-dark);
+  margin: 0;
+}
+
+/* Individual experience entries */
+
+.portfolio-entry {
+  display: grid;
+  grid-template-columns: 105px minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.7rem 0;
+  border-bottom: 1px solid rgba(100, 130, 112, 0.25);
+}
+
+.entry-date {
+  font-size: 0.72rem;
+  letter-spacing: 1px;
+  line-height: 1.7;
+  color: #718879;
+  font-weight: bold;
+  padding-top: 0.4rem;
+}
+
+.entry-content {
+  min-width: 0;
+}
+
+.entry-content h3 {
+  font-size: 1.4rem;
+  line-height: 1.4;
+  color: var(--accent-dark);
+  margin: 0 0 0.6rem;
+}
+
+.entry-institution {
+  font-size: 0.96rem;
+  font-weight: bold;
+  line-height: 1.7;
+  color: #64796c;
+  margin-bottom: 1rem;
+}
+
+.entry-content > p:not(.entry-institution) {
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.entry-content ul {
+  padding-left: 1.3rem;
+  margin-top: 1rem;
+}
+
+.entry-content li {
+  line-height: 1.8;
+  margin-bottom: 0.6rem;
+}
+
+/* National Science Day feature */
+
+.nsd-heading {
+  margin-top: 2.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: #e1eadf;
+  border-left: 4px solid var(--accent-soft);
+  border-radius: 5px;
+}
+
+.nsd-heading > span {
+  font-size: 0.68rem;
+  letter-spacing: 1.5px;
+  color: #688674;
+  font-weight: bold;
+}
+
+.nsd-heading h3 {
+  margin: 0.6rem 0;
+  font-size: 1.8rem;
+}
+
+.nsd-heading p {
+  font-size: 0.96rem;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+/* National Science Day photo gallery */
+
+.nsd-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+.nsd-gallery figure {
+  min-width: 0;
+  margin: 0;
+  padding: 0.6rem;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #d8dfd2;
+  border-radius: 7px;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+/* First photograph spans the gallery width */
+
+.nsd-gallery figure:first-child {
+  grid-column: 1 / -1;
+}
+
+.nsd-gallery figure:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(31, 61, 51, 0.09);
+}
+
+.nsd-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.nsd-gallery figure:first-child img {
+  aspect-ratio: 16 / 9;
+}
+
+.nsd-gallery figcaption {
+  padding: 0.9rem 0.4rem 0.6rem;
+}
+
+.nsd-gallery figcaption span {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 1.2px;
+  color: #789b88;
+  margin-bottom: 0.6rem;
+}
+
+.nsd-gallery figcaption strong {
+  display: block;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--accent-dark);
+}
+
+.nsd-gallery figcaption p {
+  font-size: 0.87rem;
+  line-height: 1.65;
+  color: #64796c;
+  margin: 0.5rem 0 0;
+}
+
+.nsd-note {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #718879;
+  margin-top: 1.2rem;
+}
+
+/* Side information panel */
+
+.experience-aside {
+  position: sticky;
+  top: 2rem;
+  padding: 1.8rem;
+  background: #e3e8d8;
+  border-radius: 5px;
+}
+
+.aside-intro h2 {
+  font-size: 1.9rem;
+  line-height: 1.3;
+  color: var(--accent-dark);
+  margin: 0 0 1rem;
+}
+
+.aside-intro h2 em {
+  font-weight: normal;
+}
+
+.aside-intro p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #52695b;
+}
+
+.aside-image {
+  margin-top: 2rem;
+}
+
+.aside-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.aside-image > span {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  color: #64796c;
+  margin-top: 0.7rem;
+}
+
+.aside-note {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #aabca8;
+}
+
+.aside-note p {
+  font-size: 0.94rem;
+  color: var(--accent-dark);
+  padding-bottom: 0.6rem;
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(100, 130, 112, 0.2);
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+
+  .experience-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .experience-aside {
+    position: static;
+    max-width: 550px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .portfolio-experience {
+    width: 100%;
+    padding: 5rem 1.3rem 3rem;
+  }
+
+  .experience-heading h1 {
+    font-size: 3.2rem;
+  }
+
+  .section-heading h2 {
+    font-size: 1.4rem;
+  }
+
+  .portfolio-entry {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .entry-date {
+    margin-bottom: 0.3rem;
+  }
+
+  .entry-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .nsd-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .nsd-gallery figure:first-child {
+    grid-column: auto;
+  }
+
+  .nsd-gallery figure:first-child img,
+  .nsd-gallery img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .experience-aside {
+    padding: 1.4rem;
+  }
+
+}
