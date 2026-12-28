@@ -2304,3 +2304,19 @@ body {
   color: var(--text-main);
   text-align: left;
 }
+
+
+/* ===== Consistent Introductory Text Across Pages ===== */
+
+.experience-summary,
+.projects-editorial-intro,
+.papers-intro,
+.page-intro {
+  color: var(--text-main);
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 1.25rem;
+  line-height: 1.8;
+  letter-spacing: normal;
+  opacity: 1;
+}
