@@ -397,3 +397,113 @@ body {
   }
 
 }
+
+
+
+/* =================================
+   PROJECTS PAGE
+================================= */
+
+.projects-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 6rem 3rem 5rem;
+}
+
+.projects-page > h1 {
+  font-size: 2.8rem;
+  color: var(--accent-dark);
+  margin-bottom: 0.8rem;
+}
+
+.projects-intro {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+/* Project categories */
+
+.project-section {
+  margin-top: 3.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.project-section > h2 {
+  font-size: 1.9rem;
+  color: var(--accent-dark);
+  margin-bottom: 1.8rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 2px solid var(--accent-soft);
+}
+
+/* Individual project cards */
+
+.project-card {
+  background: rgba(255, 255, 255, 0.55);
+  padding: 1.8rem 2rem;
+  margin-bottom: 1.8rem;
+  border-left: 4px solid var(--accent-soft);
+  border-radius: 10px;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.project-card:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: translateY(-3px);
+}
+
+.project-card h3 {
+  font-size: 1.35rem;
+  line-height: 1.5;
+  color: var(--accent-dark);
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+
+.project-institution {
+  font-size: 1.05rem;
+  margin: 0.3rem 0;
+  line-height: 1.6;
+}
+
+.project-date {
+  font-size: 1rem;
+  font-style: italic;
+  color: #62766c;
+  margin: 0.4rem 0 1rem;
+}
+
+.project-card ul {
+  padding-left: 1.4rem;
+  margin-bottom: 0;
+}
+
+.project-card li {
+  line-height: 1.8;
+  margin-bottom: 0.35rem;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+  .projects-page {
+    padding: 5rem 1.5rem 3rem;
+  }
+
+  .projects-page > h1 {
+    font-size: 2.3rem;
+  }
+
+  .project-section > h2 {
+    font-size: 1.6rem;
+  }
+
+  .project-card {
+    padding: 1.4rem 1.2rem;
+  }
+
+  .project-card h3 {
+    font-size: 1.2rem;
+  }
+}
