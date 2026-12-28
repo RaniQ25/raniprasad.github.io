@@ -1969,3 +1969,318 @@ body {
   color: #9b766b;
   font-weight: bold;
 }
+
+/* ==========================================
+   PROJECTS PAGE - ASYMMETRIC PORTFOLIO
+========================================== */
+
+.portfolio-projects {
+  max-width: 1200px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  padding: 6rem 2rem 5rem;
+  box-sizing: border-box;
+  color: var(--text-main);
+}
+
+/* Page heading */
+
+.projects-editorial-header {
+  max-width: 850px;
+  margin-bottom: 4rem;
+}
+
+.projects-editorial-header h1 {
+  font-size: clamp(3.5rem, 7vw, 5.5rem);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: var(--accent-dark);
+  margin: 0 0 1rem;
+}
+
+.projects-editorial-header h1 span {
+  color: #b47e70;
+}
+
+.projects-editorial-subtitle {
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  line-height: 1.7;
+  color: #9b766b;
+  margin: 1.2rem 0 1.5rem;
+}
+
+.projects-editorial-intro {
+  max-width: 750px;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--text-main);
+}
+
+/* Main asymmetric layout */
+
+.projects-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+/* Shared metadata */
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 1.8rem;
+  font-size: 0.7rem;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: #718879;
+}
+
+/* Featured education project */
+
+.project-feature {
+  position: relative;
+  overflow: hidden;
+  padding: 2.5rem;
+  background: #f7f4eb;
+  border: 1px solid #e1e3d7;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.project-feature:hover,
+.project-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(31, 61, 51, 0.09);
+}
+
+.project-feature h2 {
+  max-width: 520px;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.3;
+  color: var(--accent-dark);
+  margin: 0 0 1.2rem;
+}
+
+.project-feature h2 em {
+  font-weight: normal;
+}
+
+.project-institution {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #52695b;
+  margin: 0.4rem 0;
+}
+
+.project-date {
+  display: inline-block;
+  font-size: 0.88rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #9b766b;
+  margin: 0.5rem 0 1rem;
+}
+
+.project-divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(100, 130, 112, 0.3);
+  margin: 1.2rem 0;
+}
+
+.project-focus-label {
+  font-size: 0.68rem;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  color: #78917c;
+  margin-bottom: 0.7rem;
+}
+
+.project-description {
+  font-size: 1rem;
+  line-height: 1.85;
+  color: #34483d;
+}
+
+.project-feature ul,
+.project-tile ul {
+  padding-left: 1.4rem;
+  margin-top: 1rem;
+}
+
+.project-feature li,
+.project-tile li {
+  font-size: 0.96rem;
+  line-height: 1.8;
+  margin-bottom: 0.8rem;
+}
+
+.project-feature li::marker,
+.project-tile li::marker {
+  color: #94b9a3;
+}
+
+/* Large decorative number */
+
+.project-index {
+  align-self: flex-end;
+  margin-top: auto;
+  padding-top: 1.5rem;
+  font-size: 4rem;
+  line-height: 1;
+  font-style: italic;
+  color: rgba(180, 126, 112, 0.35);
+}
+
+/* Right-side project stack */
+
+.project-side-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Smaller project panels */
+
+.project-tile {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  padding: 2rem;
+  border: 1px solid rgba(100, 130, 112, 0.2);
+  border-radius: 8px;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.project-bioplastic {
+  background: #dce8e8;
+}
+
+.project-biology {
+  background: #e6eadb;
+}
+
+.project-tile h2 {
+  font-size: 1.65rem;
+  line-height: 1.4;
+  color: var(--accent-dark);
+  margin: 0 0 1rem;
+}
+
+.project-tile .project-institution {
+  font-size: 0.95rem;
+}
+
+.project-tile ul {
+  margin-bottom: 0;
+}
+
+.project-tile li {
+  font-size: 0.92rem;
+}
+
+.project-tile .project-index {
+  font-size: 3rem;
+  padding-top: 1rem;
+}
+
+/* Closing statement */
+
+.projects-closing {
+  margin-top: 4rem;
+  padding: 2rem 0;
+  border-top: 1px solid #94c9b3;
+  border-bottom: 1px solid #94c9b3;
+}
+
+.projects-closing > span {
+  font-size: 0.7rem;
+  font-weight: bold;
+  letter-spacing: 1.8px;
+  color: #9b766b;
+}
+
+.projects-closing p {
+  max-width: 850px;
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #52695b;
+  margin: 1rem 0 0;
+}
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+
+  .projects-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .project-feature {
+    min-height: auto;
+  }
+
+  .project-side-stack {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .portfolio-projects {
+    width: 100%;
+    padding: 5rem 1.3rem 3rem;
+  }
+
+  .projects-editorial-header h1 {
+    font-size: 3.3rem;
+  }
+
+  .projects-editorial-subtitle {
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+  }
+
+  .projects-editorial-intro {
+    font-size: 1rem;
+  }
+
+  .project-feature {
+    padding: 1.5rem;
+  }
+
+  .project-feature h2 {
+    font-size: 1.8rem;
+  }
+
+  .project-side-stack {
+    grid-template-columns: 1fr;
+  }
+
+  .project-tile {
+    padding: 1.5rem;
+  }
+
+  .project-tile h2 {
+    font-size: 1.4rem;
+  }
+
+  .projects-closing p {
+    font-size: 1rem;
+  }
+
+}
