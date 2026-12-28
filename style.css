@@ -1950,3 +1950,22 @@ body {
   }
 
 }
+/* ===== Editorial subtitles: bold terracotta ===== */
+
+/* About page */
+.about-deck {
+  color: #9b766b;
+  font-weight: bold;
+}
+
+/* Papers page */
+.papers-header .editorial-subtitle {
+  color: #9b766b;
+  font-weight: bold;
+}
+
+/* Experience page */
+.experience-heading > .editorial-subtitle {
+  color: #9b766b;
+  font-weight: bold;
+}
