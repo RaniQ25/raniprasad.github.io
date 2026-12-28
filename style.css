@@ -1514,7 +1514,7 @@ body {
   margin: 2rem auto;
   padding: 5rem 4rem;
   box-sizing: border-box;
-  background: #f7f4eb;
+  background: var(--bg-main);
   color: #26382f;
   border-radius: 5px;
 }
@@ -1690,8 +1690,8 @@ body {
 .about-highlight {
   margin: 2.5rem 0;
   padding: 1.8rem 2rem;
-  background: #e4e9d9;
-  border-left: 4px solid #a6b99d;
+  background: #f7f4eb;
+  border-left: 4px solid #c8a99b;
 }
 
 .about-highlight > span {
