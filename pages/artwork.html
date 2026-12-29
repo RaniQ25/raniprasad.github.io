@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,10 +10,8 @@
 
 <body>
 
-  <!-- Hamburger Menu -->
   <div class="hamburger" onclick="toggleMenu()">☰</div>
 
-  <!-- Sidebar -->
   <nav id="sidebar">
     <a href="../index.html">Home</a>
     <a href="about.html">About</a>
@@ -24,7 +23,6 @@
 
   <main class="artwork-page">
 
-    <!-- Page Heading -->
     <header class="artwork-hero">
 
       <div class="artwork-label">ARTWORK & CREATIVE PRACTICE</div>
@@ -46,8 +44,6 @@
 
     </header>
 
-
-    <!-- An Evolving Practice -->
     <section class="evolving-section">
 
       <div class="section-label">REFLECTION</div>
@@ -101,8 +97,6 @@
 
     </section>
 
-
-    <!-- Collection 1: Drawing Studies -->
     <section class="artwork-collection">
 
       <div class="collection-heading">
@@ -122,8 +116,6 @@
 
     </section>
 
-
-    <!-- Collection 2: Painting -->
     <section class="artwork-collection painting-collection">
 
       <div class="collection-heading">
@@ -145,8 +137,6 @@
 
   </main>
 
-
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-box">
       Rani Prasad ·
@@ -160,8 +150,6 @@
     </div>
   </footer>
 
-
-  <!-- Load the 47 artwork images -->
   <script>
 
     function toggleMenu() {
@@ -171,40 +159,30 @@
     // Drawings: 1.jpg to 22.jpg
     const drawings = Array.from(
       { length: 22 },
-      (_, i) => ({
-        file: `${i + 1}.jpg`,
-        caption: `Drawing ${String(i + 1).padStart(2, "0")}`
-      })
+      (_, i) => `${i + 1}.jpg`
     );
 
     // Paintings: a.jpg to y.jpg
     const paintings = Array.from(
       { length: 25 },
-      (_, i) => ({
-        file: `${String.fromCharCode(97 + i)}.jpg`,
-        caption: `Painting ${String.fromCharCode(65 + i)}`
-      })
+      (_, i) => `${String.fromCharCode(97 + i)}.jpg`
     );
 
     function displayArtworks(works, galleryId) {
 
       const gallery = document.getElementById(galleryId);
 
-      works.forEach(work => {
+      works.forEach(file => {
 
         const figure = document.createElement("figure");
         figure.className = "artwork-item";
 
         const image = document.createElement("img");
-        image.src = `../assets/artwork/${work.file}`;
-        image.alt = work.caption;
+        image.src = `../assets/artwork/${file}`;
+        image.alt = "Artwork by Rani Prasad";
         image.loading = "lazy";
 
-        const caption = document.createElement("figcaption");
-        caption.textContent = work.caption;
-
         figure.appendChild(image);
-        figure.appendChild(caption);
         gallery.appendChild(figure);
 
       });
