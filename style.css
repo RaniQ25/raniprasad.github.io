@@ -3015,3 +3015,218 @@ body {
     gap: 1rem;
   }
 }
+
+
+/* ===== Editorial Reflection with Artist Journal Details ===== */
+
+.evolving-section {
+  background: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(148, 201, 179, 0.45);
+  border-radius: 18px;
+  padding: 3.5rem;
+  margin: 2rem 0 6rem;
+  box-shadow: 0 12px 35px rgba(31, 61, 51, 0.05);
+}
+
+.reflection-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.reflection-top .section-label {
+  background: #d9e8e1;
+  color: #34594a;
+  padding: 0.65rem 1.2rem;
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+}
+
+.reflection-index {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  color: #8b7770;
+}
+
+.evolving-section h2 {
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  color: var(--accent-dark);
+  margin: 0 0 1.5rem;
+}
+
+.reflection-opening {
+  font-size: 1.3rem !important;
+  line-height: 1.85 !important;
+  max-width: 900px;
+  color: #344b40 !important;
+}
+
+.reflection-divider {
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    #94c9b3,
+    #e7c5b2,
+    transparent
+  );
+  margin: 2.5rem 0;
+}
+
+.reflection-subsection {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+.reflection-number {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-style: italic;
+  color: #a77d70;
+  border-right: 2px solid #b8d9ca;
+  padding-right: 1rem;
+  align-self: start;
+}
+
+.reflection-subsection h3 {
+  font-size: 1.65rem;
+  color: #315344;
+  margin: 0 0 1rem;
+}
+
+.reflection-subsection p {
+  font-size: 1.08rem !important;
+  line-height: 1.9 !important;
+  color: #35423c !important;
+  margin-bottom: 1.2rem;
+}
+
+/* Materials strip */
+
+.medium-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 2rem 0 3.5rem 70px;
+}
+
+.medium-strip span {
+  padding: 0.55rem 1rem;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  background: #e2eee7;
+  color: #385a49;
+}
+
+.medium-strip span:nth-child(2n) {
+  background: #f3e5dc;
+  color: #805d50;
+}
+
+.medium-strip span:last-child {
+  background: #dce7ed;
+  color: #526b79;
+  font-style: italic;
+}
+
+/* A journal-like question */
+
+.reflection-question {
+  position: relative;
+  background: #f3e8df;
+  border-left: 5px solid #c58d75;
+  border-radius: 0 14px 14px 0;
+  padding: 1.7rem 2rem;
+  margin: 3.5rem 0 3.5rem 70px;
+}
+
+.question-mark {
+  font-family: Georgia, serif;
+  font-size: 3.5rem;
+  line-height: 0.8;
+  color: #b77e68;
+}
+
+.reflection-question p {
+  font-size: 1.3rem !important;
+  font-style: italic;
+  line-height: 1.65 !important;
+  color: #493e37 !important;
+  margin: 0.5rem 0 0;
+}
+
+/* Closing reflection */
+
+.reflection-ending {
+  margin: 4rem 0 0 70px;
+  padding: 2rem 2.2rem;
+  background: #e5eee8;
+  border-radius: 14px;
+  border-bottom: 3px solid #94c9b3;
+}
+
+.ending-label {
+  display: inline-block;
+  color: #8a6d61;
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  margin-bottom: 1rem;
+}
+
+.reflection-ending p {
+  font-size: 1.12rem !important;
+  line-height: 1.85 !important;
+  color: #30483c !important;
+  margin: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .evolving-section {
+    padding: 1.5rem;
+  }
+
+  .reflection-top {
+    align-items: flex-start;
+  }
+
+  .reflection-subsection {
+    grid-template-columns: 35px 1fr;
+    gap: 0.8rem;
+    margin: 2.5rem 0;
+  }
+
+  .reflection-number {
+    font-size: 1.1rem;
+    padding-right: 0.5rem;
+  }
+
+  .reflection-subsection h3 {
+    font-size: 1.35rem;
+  }
+
+  .medium-strip,
+  .reflection-question,
+  .reflection-ending {
+    margin-left: 0;
+  }
+
+  .reflection-question {
+    padding: 1.3rem;
+  }
+
+  .reflection-question p {
+    font-size: 1.1rem !important;
+  }
+
+  .reflection-ending {
+    padding: 1.5rem;
+  }
+}
