@@ -3230,3 +3230,12 @@ body {
     padding: 1.5rem;
   }
 }
+/* Materials and techniques yet to explore */
+
+.medium-strip span:nth-last-child(1),
+.medium-strip span:nth-last-child(2) {
+  background: #dce7ed;
+  color: #526b79;
+  border: 1px dashed #91aebc;
+  font-style: italic;
+}
