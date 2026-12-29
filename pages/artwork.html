@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +11,10 @@
 
 <body>
 
+  <!-- Hamburger Menu -->
   <div class="hamburger" onclick="toggleMenu()">☰</div>
 
+  <!-- Sidebar Navigation -->
   <nav id="sidebar">
     <a href="../index.html">Home</a>
     <a href="about.html">About</a>
@@ -23,9 +26,12 @@
 
   <main class="artwork-page">
 
+    <!-- Page Heading -->
     <header class="artwork-hero">
 
-      <div class="artwork-label">ARTWORK & CREATIVE PRACTICE</div>
+      <div class="artwork-label">
+        ARTWORK & CREATIVE PRACTICE
+      </div>
 
       <h1>
         Artwork &<br>
@@ -44,6 +50,8 @@
 
     </header>
 
+
+    <!-- Reflection -->
     <section class="evolving-section">
 
       <div class="section-label">REFLECTION</div>
@@ -97,14 +105,19 @@
 
     </section>
 
+
+    <!-- Collection 1: Drawings -->
     <section class="artwork-collection">
 
       <div class="collection-heading">
+
         <span class="collection-number">01</span>
+
         <div>
           <h2>Drawing Studies</h2>
           <p>Graphite · Charcoal · Pencil on paper</p>
         </div>
+
       </div>
 
       <p class="collection-description">
@@ -116,14 +129,19 @@
 
     </section>
 
+
+    <!-- Collection 2: Paintings -->
     <section class="artwork-collection painting-collection">
 
       <div class="collection-heading">
+
         <span class="collection-number">02</span>
+
         <div>
           <h2>Painting & Experiments with Colour</h2>
           <p>Oil pastel · Watercolour · Poster colour · Acrylic · Oil</p>
         </div>
+
       </div>
 
       <p class="collection-description">
@@ -137,7 +155,10 @@
 
   </main>
 
+
+  <!-- Footer -->
   <footer class="site-footer">
+
     <div class="footer-box">
       Rani Prasad ·
       <a href="mailto:rani@hbcse.tifr.res.in">
@@ -148,10 +169,14 @@
     <div class="footer-copy">
       © Rani Prasad
     </div>
+
   </footer>
 
+
+  <!-- Artwork Gallery Script -->
   <script>
 
+    // Hamburger menu
     function toggleMenu() {
       document.getElementById("sidebar").classList.toggle("open");
     }
@@ -168,6 +193,7 @@
       (_, i) => `${String.fromCharCode(97 + i)}.jpg`
     );
 
+    // Display artwork images without captions
     function displayArtworks(works, galleryId) {
 
       const gallery = document.getElementById(galleryId);
@@ -178,6 +204,7 @@
         figure.className = "artwork-item";
 
         const image = document.createElement("img");
+
         image.src = `../assets/artwork/${file}`;
         image.alt = "Artwork by Rani Prasad";
         image.loading = "lazy";
@@ -186,8 +213,10 @@
         gallery.appendChild(figure);
 
       });
+
     }
 
+    // Load both artwork collections
     displayArtworks(drawings, "drawing-gallery");
     displayArtworks(paintings, "painting-gallery");
 
