@@ -1,20 +1,207 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Artwork & Creative Practice | Rani Prasad</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    /* Artwork page layout */
+
+    .artwork-page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 5rem 2.5rem;
+    }
+
+    .artwork-hero {
+      padding: 2rem 0 4rem;
+    }
+
+    .artwork-label,
+    .section-label {
+      display: inline-block;
+      background: #c9dfe0;
+      color: #29443d;
+      padding: 0.7rem 2rem;
+      letter-spacing: 0.2em;
+      font-weight: bold;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .artwork-hero h1 {
+      font-size: clamp(3rem, 7vw, 6rem);
+      line-height: 1.05;
+      color: var(--accent-dark);
+      margin: 0 0 1.5rem;
+    }
+
+    .artwork-hero h1 em {
+      color: #718f82;
+    }
+
+    .artwork-tagline {
+      color: #96766e;
+      font-size: 1.15rem;
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      margin-bottom: 2rem;
+    }
+
+    .artwork-intro {
+      max-width: 900px;
+      font-size: 1.3rem;
+      line-height: 1.8;
+    }
+
+    /* Reflection */
+
+    .evolving-section {
+      background: rgba(255, 255, 255, 0.48);
+      border-radius: 18px;
+      padding: 3rem;
+      margin: 1rem 0 5rem;
+      border: 1px solid rgba(148, 201, 179, 0.35);
+    }
+
+    .evolving-section h2 {
+      color: var(--accent-dark);
+      font-size: 2.4rem;
+      margin: 0 0 2rem;
+    }
+
+    .evolving-section p {
+      font-size: 1.12rem;
+      line-height: 1.95;
+      margin-bottom: 1.5rem;
+      color: var(--text-main);
+    }
+
+    /* Artwork collections */
+
+    .artwork-collection {
+      margin: 5rem 0;
+    }
+
+    .collection-heading {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      border-bottom: 2px solid var(--accent-soft);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .collection-number {
+      font-size: 2.5rem;
+      color: #96766e;
+      font-style: italic;
+    }
+
+    .collection-heading h2 {
+      color: var(--accent-dark);
+      font-size: 2rem;
+      margin: 0 0 0.5rem;
+    }
+
+    .collection-heading p {
+      color: #718f82;
+      margin: 0;
+      letter-spacing: 0.04em;
+    }
+
+    .collection-description {
+      line-height: 1.8;
+      margin-bottom: 2rem;
+      max-width: 850px;
+    }
+
+    /* Image gallery */
+
+    .artwork-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.8rem;
+      align-items: start;
+    }
+
+    .artwork-item {
+      margin: 0;
+      padding: 0.7rem;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(148, 201, 179, 0.35);
+      border-radius: 13px;
+      box-shadow: 0 5px 18px rgba(31, 61, 51, 0.07);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .artwork-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(31, 61, 51, 0.14);
+    }
+
+    .artwork-item img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 650px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #f8faf7;
+    }
+
+    /* Responsive layout */
+
+    @media (max-width: 700px) {
+      .artwork-page {
+        padding: 4rem 1.2rem;
+      }
+
+      .artwork-hero h1 {
+        font-size: 3rem;
+      }
+
+      .artwork-intro {
+        font-size: 1.1rem;
+      }
+
+      .evolving-section {
+        padding: 1.5rem;
+      }
+
+      .evolving-section h2 {
+        font-size: 1.9rem;
+      }
+
+      .evolving-section p {
+        font-size: 1rem;
+      }
+
+      .artwork-grid {
+        grid-template-columns: 1fr;
+        gap: 1.3rem;
+      }
+
+      .collection-heading {
+        gap: 1rem;
+      }
+
+      .collection-heading h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <!-- Hamburger Menu -->
+  <!-- Navigation -->
   <div class="hamburger" onclick="toggleMenu()">☰</div>
 
-  <!-- Sidebar Navigation -->
   <nav id="sidebar">
     <a href="../index.html">Home</a>
     <a href="about.html">About</a>
@@ -26,12 +213,10 @@
 
   <main class="artwork-page">
 
-    <!-- Page Heading -->
+    <!-- Main heading -->
     <header class="artwork-hero">
 
-      <div class="artwork-label">
-        ARTWORK & CREATIVE PRACTICE
-      </div>
+      <div class="artwork-label">ARTWORK & CREATIVE PRACTICE</div>
 
       <h1>
         Artwork &<br>
@@ -49,7 +234,6 @@
       </p>
 
     </header>
-
 
     <!-- Reflection -->
     <section class="evolving-section">
@@ -105,19 +289,15 @@
 
     </section>
 
-
-    <!-- Collection 1: Drawings -->
+    <!-- Drawing collection -->
     <section class="artwork-collection">
 
       <div class="collection-heading">
-
         <span class="collection-number">01</span>
-
         <div>
           <h2>Drawing Studies</h2>
           <p>Graphite · Charcoal · Pencil on paper</p>
         </div>
-
       </div>
 
       <p class="collection-description">
@@ -129,19 +309,15 @@
 
     </section>
 
-
-    <!-- Collection 2: Paintings -->
+    <!-- Painting collection -->
     <section class="artwork-collection painting-collection">
 
       <div class="collection-heading">
-
         <span class="collection-number">02</span>
-
         <div>
           <h2>Painting & Experiments with Colour</h2>
           <p>Oil pastel · Watercolour · Poster colour · Acrylic · Oil</p>
         </div>
-
       </div>
 
       <p class="collection-description">
@@ -155,10 +331,8 @@
 
   </main>
 
-
   <!-- Footer -->
   <footer class="site-footer">
-
     <div class="footer-box">
       Rani Prasad ·
       <a href="mailto:rani@hbcse.tifr.res.in">
@@ -169,31 +343,27 @@
     <div class="footer-copy">
       © Rani Prasad
     </div>
-
   </footer>
 
-
-  <!-- Artwork Gallery Script -->
   <script>
 
-    // Hamburger menu
     function toggleMenu() {
       document.getElementById("sidebar").classList.toggle("open");
     }
 
-    // Drawings: 1.jpg to 22.jpg
+    // Drawing images: 1.jpg to 22.jpg
     const drawings = Array.from(
       { length: 22 },
       (_, i) => `${i + 1}.jpg`
     );
 
-    // Paintings: a.jpg to y.jpg
+    // Painting images: a.jpg to y.jpg
     const paintings = Array.from(
       { length: 25 },
       (_, i) => `${String.fromCharCode(97 + i)}.jpg`
     );
 
-    // Display artwork images without captions
+    // Display images without individual labels
     function displayArtworks(works, galleryId) {
 
       const gallery = document.getElementById(galleryId);
@@ -205,7 +375,9 @@
 
         const image = document.createElement("img");
 
-        image.src = `../assets/artwork/${file}`;
+        // Images are stored directly inside the assets folder
+        image.src = `../assets/${file}`;
+
         image.alt = "Artwork by Rani Prasad";
         image.loading = "lazy";
 
@@ -213,10 +385,8 @@
         gallery.appendChild(figure);
 
       });
-
     }
 
-    // Load both artwork collections
     displayArtworks(drawings, "drawing-gallery");
     displayArtworks(paintings, "painting-gallery");
 
