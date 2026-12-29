@@ -2815,3 +2815,203 @@ body {
     font-size: 2rem;
   }
 }
+
+
+
+/* =========================================
+   ARTWORK PAGE — OVERALL DESIGN
+========================================= */
+
+.artwork-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 3rem;
+}
+
+/* =========================================
+   REFLECTION PANEL
+========================================= */
+
+.evolving-section {
+  max-width: 1000px;
+  margin: 4rem auto 6rem;
+  padding: 3.5rem 4rem;
+  background: rgba(255, 255, 255, 0.48);
+  border: 1px solid rgba(148, 201, 179, 0.35);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(31, 61, 51, 0.045);
+}
+
+.section-label,
+.artwork-label {
+  display: inline-block;
+  background: #c9dddc;
+  color: #29483e;
+  padding: 0.65rem 2rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.22em;
+}
+
+.evolving-section h2 {
+  font-size: 2.7rem;
+  line-height: 1.2;
+  color: var(--accent-dark);
+  margin: 1.5rem 0 2.5rem;
+  padding-bottom: 1.3rem;
+  border-bottom: 2px solid var(--accent-soft);
+}
+
+.evolving-section p {
+  font-size: 1.12rem;
+  line-height: 1.95;
+  color: #34423c;
+  margin: 0 0 1.8rem;
+}
+
+.evolving-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   ARTWORK COLLECTION HEADINGS
+========================================= */
+
+.artwork-collection {
+  max-width: 1100px;
+  margin: 6rem auto;
+}
+
+.collection-heading {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.collection-number {
+  font-size: 1.5rem;
+  color: #8a9e91;
+  border-right: 2px solid var(--accent-soft);
+  padding-right: 1.5rem;
+}
+
+.collection-heading h2 {
+  color: var(--accent-dark);
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+}
+
+.collection-heading p {
+  color: #78877e;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.collection-description {
+  max-width: 800px;
+  line-height: 1.8;
+  color: #4a5c53;
+  margin-bottom: 2.5rem;
+}
+
+/* =========================================
+   ARTWORK IMAGE GALLERY
+========================================= */
+
+.artwork-grid {
+  columns: 3;
+  column-gap: 1.5rem;
+}
+
+.artwork-item {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 1.5rem;
+  padding: 0.65rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(148, 201, 179, 0.35);
+  border-radius: 12px;
+  overflow: hidden;
+  break-inside: avoid;
+  box-shadow: 0 5px 18px rgba(31, 61, 51, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artwork-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(31, 61, 51, 0.13);
+}
+
+.artwork-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 7px;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.artwork-item:hover img {
+  transform: scale(1.015);
+}
+
+/* Hide painting captions */
+
+.painting-collection .artwork-item figcaption {
+  display: none;
+}
+
+/* Drawing captions */
+
+.artwork-item figcaption {
+  padding: 0.8rem 0.4rem 0.3rem;
+  color: #61776a;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+  .artwork-grid {
+    columns: 2;
+  }
+
+  .artwork-page {
+    padding: 4rem 1.5rem;
+  }
+
+  .evolving-section {
+    padding: 2.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .artwork-grid {
+    columns: 1;
+  }
+
+  .evolving-section {
+    padding: 2rem 1.4rem;
+  }
+
+  .evolving-section h2 {
+    font-size: 2rem;
+  }
+
+  .evolving-section p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .collection-heading h2 {
+    font-size: 1.5rem;
+  }
+
+  .collection-heading {
+    gap: 1rem;
+  }
+}
