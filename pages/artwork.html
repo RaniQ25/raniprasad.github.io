@@ -2,56 +2,218 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Artwork | Rani Prasad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artwork & Creative Practice | Rani Prasad</title>
   <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
 
-<!-- Hamburger -->
-<div class="hamburger" onclick="toggleMenu()">☰</div>
+  <!-- Hamburger Menu -->
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
 
-<!-- Sidebar -->
-<nav id="sidebar">
-  <a href="../index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="papers.html">Papers</a>
-  <a href="experience.html">Experience</a>
-  <a href="projects.html">Projects</a>
-  <a href="artwork.html">Artwork</a>
-</nav>
+  <!-- Sidebar -->
+  <nav id="sidebar">
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="papers.html">Papers</a>
+    <a href="experience.html">Experience</a>
+    <a href="projects.html">Projects</a>
+    <a href="artwork.html">Artwork</a>
+  </nav>
 
-<!-- Page Content -->
-<h1>Artwork & Creative Practice</h1>
+  <main class="artwork-page">
 
-<p>
-Alongside my academic work, I engage in visual and creative practices that
-inform my thinking about learning, observation, and expression.
-</p>
+    <!-- Page Heading -->
+    <header class="artwork-hero">
 
-<ul>
-  <li>Painting</li>
-  <li>Calligraphy</li>
-  <li>Gardening</li>
-  <li>Reading</li>
-</ul>
+      <div class="artwork-label">ARTWORK & CREATIVE PRACTICE</div>
 
-<p>
-This page will gradually showcase selected artworks.
-</p>
+      <h1>
+        Artwork &<br>
+        <em>Creative Practice</em>
+      </h1>
 
-<!-- Script -->
-<script src="../script.js"></script>
-<footer class="site-footer">
-  <div class="footer-box">
-    Rani Prasad ·
-    <a href="mailto:rani@hbcse.tifr.res.in">rani@hbcse.tifr.res.in</a>
-  </div>
-  <div class="footer-copy">
-    © Rani Prasad
-  </div>
-</footer>
+      <p class="artwork-tagline">
+        Drawing · Painting · Exploration · Expression
+      </p>
 
+      <p class="artwork-intro">
+        Alongside my academic work, I engage in visual and creative
+        practices that inform my thinking about learning, observation,
+        and expression.
+      </p>
+
+    </header>
+
+
+    <!-- An Evolving Practice -->
+    <section class="evolving-section">
+
+      <div class="section-label">REFLECTION</div>
+
+      <h2>An Evolving Practice</h2>
+
+      <p>
+        My engagement with art is still evolving. I am interested in
+        exploring different mediums, materials and surfaces, and in
+        understanding how each of them might shape the way I observe
+        and express something. Having worked with graphite, charcoal,
+        oil pastels, watercolours, poster colours, acrylics and oils,
+        I hope to experiment further with mediums such as gouache,
+        oil watercolours, sketchbooks and more.
+      </p>
+
+      <p>
+        I am also interested in thinking about what I expect from the
+        process of making art. Should a work reflect the mood I am in
+        when I make it, or should I try to create something that remains
+        independent of that moment? Does a work need to feel aesthetically
+        satisfying to me, or to someone looking at it? Or can the act of
+        making itself be enough — a way of refreshing my mind, following
+        a curiosity, working through a feeling, or simply spending time
+        with a material?
+      </p>
+
+      <p>
+        I don't have definite answers to these questions. I am beginning
+        to see art as both a practice and a process: sometimes deliberate,
+        sometimes spontaneous, sometimes an exploration of technique,
+        and sometimes simply an opportunity to make something without
+        knowing where it will lead.
+      </p>
+
+      <p>
+        My 12 years of engagement with art and the ongoing part-time
+        course at Sir Jamsetjee Jeejeebhoy School of Art (Sir J. J.
+        School of Art), Mumbai, India, are providing opportunities to
+        learn, experiment and observe differently. As I begin exploring
+        landscape and other forms of visual expression, I hope this
+        collection will continue to grow and change.
+      </p>
+
+      <p>
+        This page is therefore not intended as a definitive portfolio,
+        but as an evolving record of my engagement with art. Some works
+        may be refined, some may remain experiments, and others may
+        eventually make way for new explorations.
+      </p>
+
+    </section>
+
+
+    <!-- Collection 1: Drawing Studies -->
+    <section class="artwork-collection">
+
+      <div class="collection-heading">
+        <span class="collection-number">01</span>
+        <div>
+          <h2>Drawing Studies</h2>
+          <p>Graphite · Charcoal · Pencil on paper</p>
+        </div>
+      </div>
+
+      <p class="collection-description">
+        Portraits, studies of form, facial features, proportions,
+        shading and observations of everyday objects.
+      </p>
+
+      <div class="artwork-grid" id="drawing-gallery"></div>
+
+    </section>
+
+
+    <!-- Collection 2: Painting -->
+    <section class="artwork-collection painting-collection">
+
+      <div class="collection-heading">
+        <span class="collection-number">02</span>
+        <div>
+          <h2>Painting & Experiments with Colour</h2>
+          <p>Oil pastel · Watercolour · Poster colour · Acrylic · Oil</p>
+        </div>
+      </div>
+
+      <p class="collection-description">
+        An exploration of colour, materials, techniques and surfaces,
+        including canvas, paper, wood and other unconventional surfaces.
+      </p>
+
+      <div class="artwork-grid" id="painting-gallery"></div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-box">
+      Rani Prasad ·
+      <a href="mailto:rani@hbcse.tifr.res.in">
+        rani@hbcse.tifr.res.in
+      </a>
+    </div>
+
+    <div class="footer-copy">
+      © Rani Prasad
+    </div>
+  </footer>
+
+
+  <!-- Load the 47 artwork images -->
+  <script>
+
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("open");
+    }
+
+    // Drawings: 1.jpg to 22.jpg
+    const drawings = Array.from(
+      { length: 22 },
+      (_, i) => ({
+        file: `${i + 1}.jpg`,
+        caption: `Drawing ${String(i + 1).padStart(2, "0")}`
+      })
+    );
+
+    // Paintings: a.jpg to y.jpg
+    const paintings = Array.from(
+      { length: 25 },
+      (_, i) => ({
+        file: `${String.fromCharCode(97 + i)}.jpg`,
+        caption: `Painting ${String.fromCharCode(65 + i)}`
+      })
+    );
+
+    function displayArtworks(works, galleryId) {
+
+      const gallery = document.getElementById(galleryId);
+
+      works.forEach(work => {
+
+        const figure = document.createElement("figure");
+        figure.className = "artwork-item";
+
+        const image = document.createElement("img");
+        image.src = `../assets/artwork/${work.file}`;
+        image.alt = work.caption;
+        image.loading = "lazy";
+
+        const caption = document.createElement("figcaption");
+        caption.textContent = work.caption;
+
+        figure.appendChild(image);
+        figure.appendChild(caption);
+        gallery.appendChild(figure);
+
+      });
+    }
+
+    displayArtworks(drawings, "drawing-gallery");
+    displayArtworks(paintings, "painting-gallery");
+
+  </script>
 
 </body>
 </html>
