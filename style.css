@@ -69,12 +69,16 @@ body {
 .hero {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 3.5rem;
-  padding: 6rem 4rem;
+  padding: 6rem 3rem;
   min-height: 100vh;
+  box-sizing: border-box;
+
   background:
     linear-gradient(rgba(238,247,242,0.88), rgba(219,238,228,0.88)),
     url("assets/bio-bg.jpg");
+
   background-size: cover;
   background-position: center;
 }
