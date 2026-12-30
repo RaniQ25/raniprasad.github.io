@@ -3246,10 +3246,12 @@ body {
 /* ===== Homepage: Slightly Larger Hero ===== */
 
 .hero {
-  gap: 4rem;
-  padding: 5rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 5rem 3rem;
 }
-
 .hero-image img {
   width: 300px;
   height: 300px;
